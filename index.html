@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Shadow Site</title>
+</head>
+
+<body style="text-align:center; font-family:Arial;">
+
+<h1>🔥 Shadow AI 🔥</h1>
+
+<p>ارفع صورة وهتشوفها هنا 👇</p>
+
+<input type="file" id="upload">
+
+<br><br>
+
+<img id="image" width="300">
+
+<script>
+document.getElementById("upload").onchange = function(e){
+let file = e.target.files[0];
+document.getElementById("image").src = URL.createObjectURL(file);
+}
+</script>
+
+</body>
+</html>
